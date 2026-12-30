@@ -108,7 +108,7 @@ def main():
     webbrowser.open(auth_url)
 
     print_colored("Waiting for authorization (complete it in your browser)...", Colors.WARNING)
-    server_thread.join(timeout=120)
+    server_thread.join(timeout=600)
     server.server_close()
 
     if not captured_code:
